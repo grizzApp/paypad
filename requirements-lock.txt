@@ -1,0 +1,10 @@
+# Tested Arch Linux runtime, Python 3.14 and distribution Qt 6.12.1
+PyQt6==6.12.1
+PyQt6-sip==13.13.1
+httpx==0.29.0
+httpcore==1.0.9
+anyio==4.16.0
+certifi==2026.11.20
+h11==0.16.0
+idna==3.20
+typing_extensions==4.16.0

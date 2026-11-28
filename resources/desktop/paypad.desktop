@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=PayPad
+Comment=Local API and webhook scratchpad
+Exec=paypad
+Icon=paypad
+Terminal=false
+Categories=Development;
+StartupNotify=true
+StartupWMClass=PayPad
